@@ -2,7 +2,7 @@
   "repo": "smilinTux/capauth",
   "branch": "main",
   "path": "docs",
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "note": "Committed fallback for the /docs viewer when the GitHub Contents API is unavailable or rate-limited. Regenerate from: python docs-manifest-gen.py smilinTux/capauth --out docs-manifest.json",
   "docs": [
     {
@@ -51,7 +51,7 @@
     },
     {
       "name": "CRYPTO_SPEC.md",
-      "title": "CRYPTO SPEC"
+      "title": "CapAuth Cryptographic Specification"
     },
     {
       "name": "DELEGATED_CAPABILITIES.md",
@@ -119,7 +119,7 @@
     },
     {
       "name": "ZERO_KNOWLEDGE_PROFILE.md",
-      "title": "ZERO KNOWLEDGE PROFILE"
+      "title": "CapAuth Zero-Knowledge Profile"
     },
     {
       "name": "authentik-capauth.md",
